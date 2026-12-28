@@ -22,7 +22,7 @@ An iOS SwiftUI app that turns Apple Watch workouts into Strava-style transparent
 - Apple Health / HealthKit enabled for real Apple Watch workouts
 
 ## Running on Your iPhone
-1. Open `ClassOverlay.xcodeproj` in Xcode.
-2. Select the `ClassOverlay` target → **Signing & Capabilities**.
-3. Check **Automatically manage signing**, choose your Apple ID (**Personal Team**), and set a unique **Bundle Identifier**.
+1. Copy `Config/Local.xcconfig.example` to `Config/Local.xcconfig` and fill in your own `DEVELOPMENT_TEAM` and `PRODUCT_BUNDLE_IDENTIFIER` (this file is gitignored).
+2. Open `ClassOverlay.xcodeproj` in Xcode.
+3. Verify your Team appears under the `ClassOverlay` target → **Signing & Capabilities** (with **Automatically manage signing** checked).
 4. Select your connected iPhone (with Developer Mode enabled) and press **Run** (`⌘R`).

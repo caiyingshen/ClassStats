@@ -25,6 +25,9 @@ xcuserdata/
 project.xcworkspace/xcuserdata/
 project.xcworkspace/xcshareddata/swiftpm/configuration/
 
+# Local signing config
+Config/Local.xcconfig
+
 # SwiftPM
 .swiftpm/
 Packages/

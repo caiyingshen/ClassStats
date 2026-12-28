@@ -1,0 +1,6 @@
+// Shared defaults for signing. Copy Config/Local.xcconfig.example to
+// Config/Local.xcconfig to override with your own Apple Team ID and bundle ID.
+PRODUCT_BUNDLE_IDENTIFIER = com.example.classstats
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"
