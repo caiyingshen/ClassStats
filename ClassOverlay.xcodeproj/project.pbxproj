@@ -1,0 +1,344 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000010000000000000001 /* ClassOverlayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000001 /* ClassOverlayApp.swift */; };
+		B00000020000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000001 /* ContentView.swift */; };
+		B00000030000000000000001 /* WorkoutListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000030000000000000001 /* WorkoutListView.swift */; };
+		B00000040000000000000001 /* WorkoutRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000040000000000000001 /* WorkoutRowView.swift */; };
+		B00000050000000000000001 /* OverlayEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000050000000000000001 /* OverlayEditorView.swift */; };
+		B00000060000000000000001 /* OverlayCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000060000000000000001 /* OverlayCanvasView.swift */; };
+		B00000070000000000000001 /* ClassPickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000070000000000000001 /* ClassPickerSheet.swift */; };
+		B00000080000000000000001 /* StudioType.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000080000000000000001 /* StudioType.swift */; };
+		B00000090000000000000001 /* WorkoutRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000090000000000000001 /* WorkoutRecord.swift */; };
+		B000000A0000000000000001 /* OverlayConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = F000000A0000000000000001 /* OverlayConfiguration.swift */; };
+		B000000B0000000000000001 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F000000B0000000000000001 /* HealthKitService.swift */; };
+		B000000C0000000000000001 /* OverlayRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F000000C0000000000000001 /* OverlayRenderer.swift */; };
+		B000000D0000000000000001 /* PhotoLibraryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F000000D0000000000000001 /* PhotoLibraryService.swift */; };
+		B000000E0000000000000001 /* Color+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = F000000E0000000000000001 /* Color+Extensions.swift */; };
+		B000000F0000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F000000F0000000000000001 /* Assets.xcassets */; };
+		B00000100000000000000001 /* StudioLogoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000120000000000000001 /* StudioLogoStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AFCFB147B8AF2F8C87D7A8B4 /* ClassOverlay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClassOverlay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F00000010000000000000001 /* ClassOverlayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassOverlayApp.swift; sourceTree = "<group>"; };
+		F00000020000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F00000030000000000000001 /* WorkoutListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutListView.swift; sourceTree = "<group>"; };
+		F00000040000000000000001 /* WorkoutRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutRowView.swift; sourceTree = "<group>"; };
+		F00000050000000000000001 /* OverlayEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayEditorView.swift; sourceTree = "<group>"; };
+		F00000060000000000000001 /* OverlayCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayCanvasView.swift; sourceTree = "<group>"; };
+		F00000070000000000000001 /* ClassPickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassPickerSheet.swift; sourceTree = "<group>"; };
+		F00000080000000000000001 /* StudioType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioType.swift; sourceTree = "<group>"; };
+		F00000090000000000000001 /* WorkoutRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutRecord.swift; sourceTree = "<group>"; };
+		F000000A0000000000000001 /* OverlayConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayConfiguration.swift; sourceTree = "<group>"; };
+		F000000B0000000000000001 /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		F000000C0000000000000001 /* OverlayRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayRenderer.swift; sourceTree = "<group>"; };
+		F000000D0000000000000001 /* PhotoLibraryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibraryService.swift; sourceTree = "<group>"; };
+		F000000E0000000000000001 /* Color+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Extensions.swift"; sourceTree = "<group>"; };
+		F000000F0000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F00000100000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F00000110000000000000001 /* ClassOverlay.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClassOverlay.entitlements; sourceTree = "<group>"; };
+		F00000120000000000000001 /* StudioLogoStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioLogoStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2DC685F2D8A058DAC2163A16 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		072BEE4B9BBA3801DCAF5432 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000001 /* ClassOverlayApp.swift */,
+				F00000100000000000000001 /* Info.plist */,
+				F00000110000000000000001 /* ClassOverlay.entitlements */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		1954A4E80B84483C16302D0C = {
+			isa = PBXGroup;
+			children = (
+				9D8EDC71F5F0B04323075440 /* ClassOverlay */,
+				D48144FBC4526EA95EC98F72 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2ACF384C49C3DC8B72262A73 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F00000080000000000000001 /* StudioType.swift */,
+				F00000090000000000000001 /* WorkoutRecord.swift */,
+				F000000A0000000000000001 /* OverlayConfiguration.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		42F2CDD9AF40DA9A1A96263D /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				F000000E0000000000000001 /* Color+Extensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		796015425A806086240F06AA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F00000020000000000000001 /* ContentView.swift */,
+				F00000030000000000000001 /* WorkoutListView.swift */,
+				F00000040000000000000001 /* WorkoutRowView.swift */,
+				F00000050000000000000001 /* OverlayEditorView.swift */,
+				F00000060000000000000001 /* OverlayCanvasView.swift */,
+				F00000070000000000000001 /* ClassPickerSheet.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9D8EDC71F5F0B04323075440 /* ClassOverlay */ = {
+			isa = PBXGroup;
+			children = (
+				072BEE4B9BBA3801DCAF5432 /* App */,
+				2ACF384C49C3DC8B72262A73 /* Models */,
+				E0069E6A4A3FA3DAEEE347FC /* Services */,
+				796015425A806086240F06AA /* Views */,
+				42F2CDD9AF40DA9A1A96263D /* Utilities */,
+				F000000F0000000000000001 /* Assets.xcassets */,
+			);
+			path = ClassOverlay;
+			sourceTree = "<group>";
+		};
+		D48144FBC4526EA95EC98F72 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AFCFB147B8AF2F8C87D7A8B4 /* ClassOverlay.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E0069E6A4A3FA3DAEEE347FC /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F000000B0000000000000001 /* HealthKitService.swift */,
+				F000000C0000000000000001 /* OverlayRenderer.swift */,
+				F000000D0000000000000001 /* PhotoLibraryService.swift */,
+				F00000120000000000000001 /* StudioLogoStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9D53BDB8345CA78B33EB6881 /* ClassOverlay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8F4B678E4FD96DEF3A591B2B /* Build configuration list for PBXNativeTarget "ClassOverlay" */;
+			buildPhases = (
+				B476E45F48CCC2488FD51722 /* Sources */,
+				2DC685F2D8A058DAC2163A16 /* Frameworks */,
+				82669FFB6A1D05C3159B126B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClassOverlay;
+			productName = ClassOverlay;
+			productReference = AFCFB147B8AF2F8C87D7A8B4 /* ClassOverlay.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		17E9C962A2536A937CF370A1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					9D53BDB8345CA78B33EB6881 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = FA66841158418A95C639A560 /* Build configuration list for PBXProject "ClassOverlay" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1954A4E80B84483C16302D0C;
+			productRefGroup = D48144FBC4526EA95EC98F72 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9D53BDB8345CA78B33EB6881 /* ClassOverlay */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		82669FFB6A1D05C3159B126B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B000000F0000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B476E45F48CCC2488FD51722 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000010000000000000001 /* ClassOverlayApp.swift in Sources */,
+				B00000020000000000000001 /* ContentView.swift in Sources */,
+				B00000030000000000000001 /* WorkoutListView.swift in Sources */,
+				B00000040000000000000001 /* WorkoutRowView.swift in Sources */,
+				B00000050000000000000001 /* OverlayEditorView.swift in Sources */,
+				B00000060000000000000001 /* OverlayCanvasView.swift in Sources */,
+				B00000070000000000000001 /* ClassPickerSheet.swift in Sources */,
+				B00000080000000000000001 /* StudioType.swift in Sources */,
+				B00000090000000000000001 /* WorkoutRecord.swift in Sources */,
+				B000000A0000000000000001 /* OverlayConfiguration.swift in Sources */,
+				B000000B0000000000000001 /* HealthKitService.swift in Sources */,
+				B000000C0000000000000001 /* OverlayRenderer.swift in Sources */,
+				B000000D0000000000000001 /* PhotoLibraryService.swift in Sources */,
+				B00000100000000000000001 /* StudioLogoStore.swift in Sources */,
+				B000000E0000000000000001 /* Color+Extensions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BC0000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BC0000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BC0000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ClassOverlay/App/ClassOverlay.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 37HA534P26;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClassOverlay/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bettyshen.classstats;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BC0000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ClassOverlay/App/ClassOverlay.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 37HA534P26;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClassOverlay/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bettyshen.classstats;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8F4B678E4FD96DEF3A591B2B /* Build configuration list for PBXNativeTarget "ClassOverlay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000030000000000000001 /* Debug */,
+				BC0000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA66841158418A95C639A560 /* Build configuration list for PBXProject "ClassOverlay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000010000000000000001 /* Debug */,
+				BC0000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 17E9C962A2536A937CF370A1 /* Project object */;
+}
